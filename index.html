@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div>
+                <h3>HOME</h3>
+                <h2 id="count-el">0</h2>
+                <button type="button" id="sub-btn" onclick="sub()"> - </button>
+                <button type="button" id="increment-btn1" onclick="increment1()"> + 1</button>
+                <button type="button" id="increment-btn2" onclick="increment2()"> + 2</button>
+                <button type="button" id="increment-btn3" onclick="increment3()"> + 3</button>
+            </div>
+            <div>
+                <h3>QUARTER</h3>
+                 <p> <span id="countElQ">1</span></p>
+                <button id="quarterBtn" onclick="handleQuarterClick()">Next Quarter</button>
+                <button id="resetBtn" onclick="resetGame()">Reset Game</button>
+
+                <p>Time Left: <span id="timerEl">15:00:00</span></p> 
+                <button id="timerstart" onclick="startTimer()">Start Timer</button>
+                <button id="timerstop" onclick="stopTimer()">Stop Timer</button>
+                <button id="resettimer" onclick="resetTimer()">Reset Timer</button>
+
+
+
+            </div>
+            <div>
+                <h3>GUEST</h3>
+                <h2 id="count-elg">0</h2>
+                <button type="button" id="sub-btng" onclick="subg()"> - </button>
+                <button type="button" id="increment-btng1" onclick="incrementg1()"> + 1</button>
+                <button type="button" id="increment-btng2" onclick="incrementg2()"> + 2</button>
+                <button type="button" id="increment-btng3" onclick="incrementg3()"> + 3</button>
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
